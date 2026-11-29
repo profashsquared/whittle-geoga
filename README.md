@@ -93,6 +93,10 @@ The one run time printed in Example 5 depends on the machine.
   not implemented.
 - The record is assumed to have mean zero.
 
+## License
+
+MIT. See the `LICENSE` file.
+
 ## Author
 
 Ashkan Ashrafi, Department of Electrical and Computer Engineering, San Diego State

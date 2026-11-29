@@ -40,6 +40,7 @@ The guide Geoga_Lowrank_Guide.pdf in the repository states the equations and
 works through examples.
 
 Repository: https://github.com/profashsquared/whittle-geoga
+Copyright (c) 2026 Ashkan Ashrafi. MIT License; see the LICENSE file.
 """
 
 import numpy as np

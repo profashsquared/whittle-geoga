@@ -1,6 +1,7 @@
 """Checks of geoga_lowrank.py against brute-force computations.
 
 Repository: https://github.com/profashsquared/whittle-geoga
+Copyright (c) 2026 Ashkan Ashrafi. MIT License; see the LICENSE file.
 
 Run:  python test_geoga_lowrank.py   (a few seconds)
 """

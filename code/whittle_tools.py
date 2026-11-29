@@ -2,6 +2,9 @@
 
 AR(p) model: x_t = sum_{i=1}^p phi_i x_{t-i} + e_t, with e_t ~ N(0, sigma2), so that
     S(w) = sigma2 / |1 - sum_i phi_i exp(-j i w)|^2,   w in radians per sample.
+
+Repository: https://github.com/profashsquared/whittle-geoga
+Copyright (c) 2026 Ashkan Ashrafi. MIT License; see the LICENSE file.
 """
 
 import numpy as np

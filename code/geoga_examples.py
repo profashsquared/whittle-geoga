@@ -2,6 +2,7 @@
 ../Geoga_Lowrank_Guide.pdf comes from the output of this script.
 
 Repository: https://github.com/profashsquared/whittle-geoga
+Copyright (c) 2026 Ashkan Ashrafi. MIT License; see the LICENSE file.
 
 Run:  python geoga_examples.py   (about 10 seconds)
 """
